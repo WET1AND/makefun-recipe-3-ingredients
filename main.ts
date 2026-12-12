@@ -1,10 +1,14 @@
-// A 3-ingredient home recipe that tastes expensive, in one line.
-// Cold rice fries dry instead of steaming, egg off the heat stays
-// silky, and just 6 drops of soy season without turning it brown.
+// Iteration v2: new dish (cacio e pepe). Grams for all three
+// ingredients, 30-second pepper toast, off-heat emulsion with
+// pasta water, and a $24 trattoria price anchor.
+// Parent review: off-heat tossing is the one technique that stops
+// pecorino clumping, so the line teaches while it sells the dish.
 import { mkdirSync, writeFileSync } from "node:fs";
 
+const LIMIT = 160;
+
 const line =
-  "Cold rice, eggs, soy sauce: fry rice in a smoking-hot pan till grains crackle, fold in beaten egg off the heat, 6 drops of soy — a $28 wok station.";
+  "200g spaghetti, 80g pecorino, 2g cracked pepper: toast 30 seconds, toss off heat with 120ml pasta water till glossy — $24 Roman trattoria, no cream.";
 if (line.length > 160) throw new Error("entry too long: " + line.length);
 
 mkdirSync("/output", { recursive: true });
